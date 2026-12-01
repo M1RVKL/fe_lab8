@@ -174,3 +174,109 @@ a {
 .soc-icon.in { background: #0077b5; }
 .soc-icon.yt { background: #ff0000; }
 .soc-icon.mail { background: #007a5c; }
+
+.hero {
+    position: relative;
+    min-height: 540px;
+    background: url('https://picsum.photos/seed/campus18/1400/700') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(20, 30, 35, 0.78) 0%, rgba(20, 30, 35, 0.35) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 60px 20px;
+}
+
+.hero-tag {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.15;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero-desc {
+    font-size: 16px;
+    margin-bottom: 32px;
+    color: #eaeaea;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--primary-green);
+    color: #ffffff;
+    padding: 14px 32px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-green-hover);
+}
+
+.approach {
+    background-color: var(--bg-peach);
+    padding: 85px 0;
+}
+
+.approach-inner {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.approach-img {
+    flex: 1;
+}
+
+.approach-img img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.approach-text {
+    flex: 1;
+}
+
+.approach-text h2 {
+    font-size: 32px;
+    line-height: 1.25;
+    margin-bottom: 22px;
+    color: var(--dark-slate);
+}
+
+.approach-text p {
+    color: var(--text-muted);
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.learn-more {
+    display: inline-block;
+    color: var(--primary-green);
+    font-weight: 500;
+    font-size: 15px;
+    border-bottom: 2px solid var(--primary-green);
+    padding-bottom: 3px;
+    margin-top: 6px;
+}
